@@ -1,0 +1,19 @@
+# configs/ewaste.yaml
+# Config dataset TA: Deteksi Barang Elektronik (E-waste)
+
+# Path ABSOLUT ke folder dataset
+path: C:/Users/LENOVO/TRAI/deteksi_aksesoris_wajah/data/ewaste
+
+# Di dalam path itu, kita pakai folder 'images' untuk train & val
+train: images
+val: images
+
+# Nama kelas (sesuaikan dengan dataset)
+# Urutan ini harus sama dengan class ID di file .txt
+names:
+  0: laptop
+  1: monitor
+  2: mouse
+  3: mobile
+  4: keyboard
+  5: plastic-bottle
